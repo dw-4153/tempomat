@@ -1,0 +1,21 @@
+@media (pointer: coarse) {
+  .suwak {
+    touch-action: pan-y;
+  }
+  .tor {
+    pointer-events: none;
+  }
+  .uchwyt {
+    --slider-thumb-size: 26px;
+    pointer-events: auto;
+  }
+}
+
+@media (max-width: 47.99em) {
+  .panel {
+    transition-property: transform, visibility;
+  }
+  .panel:not([data-otwarty]) {
+    visibility: hidden;
+  }
+}

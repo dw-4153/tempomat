@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "cd strona && npm ci",
+  "buildCommand": "cd strona && npm run build",
+  "outputDirectory": "strona/dist"
+}
